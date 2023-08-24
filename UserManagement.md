@@ -65,7 +65,7 @@ Test that password change by admin emails are sent.
 1.  Click Change password next to a user whose email you can access. Click Cancel.
 3.  Click Change password again.
 5.  Enter passwords that do not match. Click Save.
-6.  Enter matching passwords that are don't meet the requirements. Click Save.
+6.  Enter matching passwords that doesn't meet the requirements. Click Save.
 7.  Enter matching passwords that meets the requirements. Click Save.
 9.  In the email, make sure the administrator information is available.
 10. Attempt to login as the user.
