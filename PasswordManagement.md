@@ -1,37 +1,63 @@
 Password Management
 ==========================
 
+The test cases need to be tested on the following pages:
+
+- Password Reset page (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#user/reset/_resettoken)
+- User profile (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#user/profile)
+- User management/Add a user (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#userManagement/addUser)
+- User management/ Change password modal (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#userManagement)
+
+(Note: Need to test these test cases on the Reset password modal that appears on the dashboard page when a user hasn't changed password yet.)
+
 **Number of test cases:** 
 
 1 - Test that password requirement list is updated correctly
 -----------------------------
 
-Test that 
+Test that under the password field, there are 4 requirements listed (i.e. One special character, One number, One uppercase letter, and 8 characters) and these requirements are marked as checked or unchecked depending on the characters entered in the field. Also make sure that the requirements listed are accessible. 
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1. Enter a special character in the password field
+2. Enter a number in the password field
+3. Enter an uppercase letter in the password field
+4. Enter at least 8 characters in the password field
+5. Remove a character in the password field (reduce the length of characters to under 8)
+6. Remove all uppercase letters in the password field
+7. Remove all numbers in the password field
+8. Remove all special characters in the password field
 
 ### Expected result
 
-*   
+*  Entering a special character in the password field will mark the "One special character" requirement as checked
+*  Entering a number in the password field will mark the "One number" requirement as checked
+*  Entering an uppercase letter in the password field will mark the "One uppercase letter" requirement as checked
+*  Entering at least 8 characters in the password field will mark the "8 characters" requirement as checked
+*  Removing a special character in the password field will mark the "One special character" requirement as unchecked
+*  Removing a number in the password field will mark the "One number" requirement as unchecked
+*  Removing an uppercase letter in the password field will mark the "One uppercase letter" requirement as unchecked
+*  Reducing the length of characters in the password field to under 8 will mark the "8 characters" requirement as unchecked
+*  Screen readers (e.g. NVDA, VoiceOver) read the requirement states (i.e. checked or unchecked)
+*  Screen readers reads the number of requirements that are fulfilled  (e.g. 1 out of 4 requirements are fulfilled)
 
 --------------------------------
 
 2 - Test that validation works
 -----------------------------
 
-Test that 
+Test that password field is validated properly.
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Enter a password that does not fulfill all of the requirements listed in the previous test case (i.e. One special character, One number, One uppercase letter, and 8 characters) and then submit the form
+2.  Enter a password that fulfills all of the requirements listed in the previous test case and then submit the form
 
 ### Expected result
 
-*   
+*   The form will not submit with a password that does not fulfill all of the requirements
+*   The form will display an error message next to the password field asking the user to make the password stronger with more capital letters, more numbers and special characters
+*   The form will not display an error message next to the password field if the user enters a password that fulfills all of the requirements
 
 --------------------------------
 
