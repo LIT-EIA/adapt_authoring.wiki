@@ -121,16 +121,17 @@ Test that the user cannot set a password that is part of the blocklist (e.g. ***
 6 - Test that the other fields are recorded properly
 -----------------------------
 
-Test that 
+Test that the other fields (if any) in a form that has the password/"confirm password" fields are recorded properly.
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Go to the User Profile page and change the first name, last name and email and set a new password 
+2.  Go to the User Management/Add user page and fill in the form
 
 ### Expected result
 
-*   
+*  The user's first name, last name, email and password are recorded properly after successfully submitting the User Profile form
+*  The new user is added properly in the User Management/Add user form
 
 --------------------------------
 
