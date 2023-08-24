@@ -8,7 +8,7 @@ The test cases need to be done on the following pages:
 - User management/Add a user (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#userManagement/addUser)
 - User management/ Change password modal (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#userManagement)
 
-(Note: Need to test these test cases on the Reset password modal that appears on the dashboard page when a user hasn't changed password yet.)
+(Note: Need to test these test cases on the Reset password modal that appears on the dashboard page that prompts the user to change their password)
 
 **Number of test cases:** 
 
