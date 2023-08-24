@@ -1,7 +1,7 @@
 Password Management
 ==========================
 
-The test cases need to be tested on the following pages:
+The test cases need to be done on the following pages:
 
 - Password Reset page (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#user/reset/_resettoken)
 - User profile (e.g. https://esdc-edsc-adaptdev.canadacentral.cloudapp.azure.com/#user/profile)
