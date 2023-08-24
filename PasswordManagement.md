@@ -35,11 +35,11 @@ _(Note: The following test cases must be done in both the obscured password fiel
 *  Entering a number in the password field will mark the "One number" requirement as checked
 *  Entering an uppercase letter in the password field will mark the "One uppercase letter" requirement as checked
 *  Entering at least 8 characters in the password field will mark the "8 characters" requirement as checked
-*  Removing a special character in the password field will mark the "One special character" requirement as unchecked
-*  Removing a number in the password field will mark the "One number" requirement as unchecked
-*  Removing an uppercase letter in the password field will mark the "One uppercase letter" requirement as unchecked
-*  Reducing the length of the password field to under 8 characters will mark the "8 characters" requirement as unchecked
-*  Screen readers (e.g. NVDA, VoiceOver) read the requirement states (i.e. checked or unchecked)
+*  Removing all special characters in the password field will mark the "One special character" requirement as unchecked
+*  Removing all numbers in the password field will mark the "One number" requirement as unchecked
+*  Removing all uppercase letters in the password field will mark the "One uppercase letter" requirement as unchecked
+*  Reducing the length of the password to under 8 characters will mark the "8 characters" requirement as unchecked
+*  Screen readers (e.g. NVDA, VoiceOver) read the changes in the requirement checklist 
 *  Screen readers reads the number of requirements that are fulfilled  (e.g. 1 out of 4 requirements are fulfilled)
 
 --------------------------------
