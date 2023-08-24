@@ -56,7 +56,7 @@ Test that password field is validated properly.
 ### Expected result
 
 *   The form will not submit with a password that does not fulfill all of the requirements
-*   The form will display an error message next to the password field asking the user to make the password stronger with more capital letters, more numbers and special characters
+*   If validation fails, the form will display an error message next to the password field asking the user to make the password stronger with more capital letters, more numbers and special characters
 *   The form will not display an error message next to the password field if the user enters a password that fulfills all of the requirements
 
 --------------------------------
@@ -64,16 +64,18 @@ Test that password field is validated properly.
 3 - Test that confirmation works
 -----------------------------
 
-Test that 
+Test that the "confirm password" field appears under the password field and that it is validated properly.
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Enter a "confirm password" that does not match the password and then submit the form
+2.  Enter a "confirm password" that matches the password and then submit the form
 
 ### Expected result
 
-*   
+*  The form will not submit with a "confirm password" that does not match the password
+*  If validation fails, the form will display an error message next to the "confirm password" field
+*  The form will not display an error message next to the "confirm password" field if the user enters a "confirm password" that matches the password
 
 --------------------------------
 
