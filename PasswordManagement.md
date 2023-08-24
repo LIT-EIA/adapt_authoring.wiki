@@ -24,7 +24,7 @@ _(Note: The following test cases must be done in both the obscured password fiel
 2. Enter a number in the password field
 3. Enter an uppercase letter in the password field
 4. Enter at least 8 characters in the password field
-5. Remove a character in the password field (reduce the length of characters to under 8)
+5. Remove a character in the password field (reduce the length of the password to under 8 characters)
 6. Remove all uppercase letters in the password field
 7. Remove all numbers in the password field
 8. Remove all special characters in the password field
@@ -38,7 +38,7 @@ _(Note: The following test cases must be done in both the obscured password fiel
 *  Removing a special character in the password field will mark the "One special character" requirement as unchecked
 *  Removing a number in the password field will mark the "One number" requirement as unchecked
 *  Removing an uppercase letter in the password field will mark the "One uppercase letter" requirement as unchecked
-*  Reducing the length of characters in the password field to under 8 will mark the "8 characters" requirement as unchecked
+*  Reducing the length of the password field to under 8 characters will mark the "8 characters" requirement as unchecked
 *  Screen readers (e.g. NVDA, VoiceOver) read the requirement states (i.e. checked or unchecked)
 *  Screen readers reads the number of requirements that are fulfilled  (e.g. 1 out of 4 requirements are fulfilled)
 
