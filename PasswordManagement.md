@@ -131,7 +131,7 @@ Test that the other fields (if any) in a form that has the password/"confirm pas
 ### Expected result
 
 *  The user's first name, last name, email and password are recorded properly after successfully submitting the User Profile form
-*  The new user is added properly in the User Management/Add user form
+*  The new user is added after successfully submitting the User Management/Add user form
 
 --------------------------------
 
