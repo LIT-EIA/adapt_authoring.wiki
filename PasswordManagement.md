@@ -18,6 +18,7 @@ The test cases need to be tested on the following pages:
 Test that under the password field, there are 4 requirements listed (i.e. One special character, One number, One uppercase letter, and 8 characters) and these requirements are marked as checked or unchecked depending on the characters entered in the field. Also make sure that the requirements listed are accessible. 
 
 ### Test steps
+_(Note: The following test cases must be done in both the obscured password field and the password text field)_
 
 1. Enter a special character in the password field
 2. Enter a number in the password field
@@ -82,32 +83,38 @@ Test that the "confirm password" field appears under the password field and that
 4 - Test that reveal password button works
 -----------------------------
 
-Test that 
+Test that the eye icon is shown when a user enters a password or a "confirm password" and the user can see the password/"confirm password" in text or obscured form by toggling the eye icon.
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Enter a password in the password/"confirm password" field
+2.  Toggle the eye/crossed-eye icon
+3.  Empty the password/"confirm password" field
 
 ### Expected result
 
-*   
+*   The eye icon appears when a user enters a password in the password/"confirm password" field
+*   The password/"confirm password" text form is shown when the eye icon is clicked
+*   The crossed-eye icon is shown when the eye icon is clicked
+*   The password/"confirm password" is obscured when the crossed-eye icon is clicked
+*   The eye/"cross-eye" icons are hidden when the password/"confirm passowrd" field is emptied 
 
 --------------------------------
 
 5 - Test that the blocklist works
 -----------------------------
 
-Test that 
+Test that the user cannot set a password that is part of the blocklist (e.g. ***REMOVED***) 
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Enter ***REMOVED*** as a new password
+2.  Enter ***REMOVED*** as a new password
 
 ### Expected result
 
-*   
+*   An error message will shown next to the password field telling the user that the password ***REMOVED*** is too common and the password will not be saved
+*   ***REMOVED*** is successfully saved because it is not part of the blocklist (for now)
 
 --------------------------------
 
