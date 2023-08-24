@@ -83,7 +83,7 @@ Test that the "confirm password" field appears under the password field and that
 4 - Test that reveal password button works
 -----------------------------
 
-Test that the eye icon is shown when a user enters a password or a "confirm password" and the user can see the password/"confirm password" in text or obscured form by toggling the eye icon.
+Test that the eye icon is shown when a user enters a password or a "confirm password" and the user can see the password/"confirm password" in text or obscured form by toggling the eye/crossed-eye icon.
 
 ### Test steps
 
@@ -95,7 +95,7 @@ Test that the eye icon is shown when a user enters a password or a "confirm pass
 
 *   The eye icon appears when a user enters a password in the password/"confirm password" field
 *   The password/"confirm password" text form is shown when the eye icon is clicked
-*   The crossed-eye icon is shown when the eye icon is clicked
+*   The crossed-eye icon is shown and the eye icon is hidden when the eye icon is clicked
 *   The password/"confirm password" is obscured when the crossed-eye icon is clicked
 *   The eye/"cross-eye" icons are hidden when the password/"confirm passowrd" field is emptied 
 
