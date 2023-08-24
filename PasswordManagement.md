@@ -138,15 +138,14 @@ Test that the other fields (if any) in a form that has the password/"confirm pas
 7 - Test that the sr-only fields works good
 -----------------------------
 
-Test that 
+Test that the sr-only fields are only visible to screen readers (e.g. NVDA, VoiceOver) and not visible in the UI
 
 ### Test steps
 
-1.  steps for checking
-2.  steps for accessibility
+1.  Turn on a screen reader and press the tab key to focus on sr-only elements
 
 ### Expected result
 
-*   
+*   The screen reader is able to detect the sr-only element and that element is not visible in the UI
 
 --------------------------------
