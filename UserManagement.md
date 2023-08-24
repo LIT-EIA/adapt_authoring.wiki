@@ -37,6 +37,62 @@ Ensures admins and user managers can add new users.
    * New users require a unique email address that is not used by an existing account.
    * Name and password fields need to be filled before submission.
 
+3 - Invite user
+-----------------------------
+
+Test that Admins can invite users.
+
+### Test steps
+
+1. Click Invite next to a user whose email you can access. Click No.
+1. Click Invite again. Click Yes.
+1. Open the email. Click Reset password.
+1. Click the url in the email. Check that the user is taken to the correct server.
+1. Login as the user.
+
+### Expected result
+
+* Admins can send out invitation emails to enabled account users.
+* Email should contain urls to correct server instance's login page and the forgotten password page. It also includes the inviter's 
+
+4 - Reset password by admin email
+-----------------------------
+
+Test that password change by admin emails are sent.
+
+### Test steps
+
+1.  
+
+### Expected result
+
+* Expected results: 
+
+4 - Reset password emails
+-----------------------------
+
+Test that password reset emails are sent.
+
+### Test steps
+
+1.  Click Reset password next to a user whose email you can access. Click No.
+3.  Click Reset password again. Click Yes.
+4.  Open the email. Click Reset password.
+5.  Enter passwords that do not match. Click Change password.
+6.  Enter matching passwords that are under 8 characters. Click Change password.
+7.  Enter matching passwords that are over 8 characters. Click Change password.
+8.  Log in as that user.
+9.  In the email, click the the Reset password link again.
+
+### Expected result
+
+* Expected results: New bullet point "Admins cannot reset other users passwords.".
+*   Password reset email is sent to the correct user.
+*   Passwords need to be 8 characters in length.
+*  "Warning modal appears when Reset password is clicked.".
+*   Reset password link will unusable after password has been successfully changed.
+
+
 5 - Account lockout - Admin unlocks it
 ------------------------------------------
 
