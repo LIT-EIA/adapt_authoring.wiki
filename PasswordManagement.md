@@ -104,7 +104,7 @@ Test that the eye icon is shown when a user enters a password or a "confirm pass
 5 - Test that the blocklist works
 -----------------------------
 
-Test that the user cannot set a password that is part of the blocklist (e.g. ***REMOVED***) 
+Test that the user cannot set a password that is part of the blocklist (e.g. Password) 
 
 ### Test steps
 
