@@ -108,8 +108,8 @@ Test that the user cannot set a password that is part of the blocklist (e.g. ***
 
 ### Test steps
 
-1.  Enter ***REMOVED*** as a new password
-2.  Enter ***REMOVED*** as a new password
+1.  Enter Password as a new password
+2.  Enter Password as a new password
 
 ### Expected result
 
