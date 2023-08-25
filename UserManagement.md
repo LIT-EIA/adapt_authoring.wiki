@@ -77,7 +77,7 @@ Test that password change by admin emails are sent.
 * Password has been changed and can be used to login
 
 
-4 - Reset password emails
+5 - Reset password emails
 -----------------------------
 
 Test that password reset emails are sent.
@@ -102,7 +102,7 @@ Test that password reset emails are sent.
 *   Reset password link will unusable after password has been successfully changed.
 
 
-5 - Account lockout - Admin unlocks it
+6 - Account lockout - Admin unlocks it
 ------------------------------------------
 
 Test that login attempts are limited.  
@@ -122,7 +122,7 @@ Test that locked accounts can be unlocked by an Admin or User Manager.
 *   Users are allowed 3 login attempts. After the 3rd attempt, the account will be locked and the user will be shown a message explaining so. Passwords that were correct will become invalidated until the account is unlocked.
 *   The account can be unlocked by an Admin in the User Management area. Locked accounts are red. The Unlock user button will now be visible.
 
-6 - Account lockout - Password reset unlocks it
+7 - Account lockout - Password reset unlocks it
 ---------------------------------------------------
 
 Test that locked accounts can be unlocked by the user.
@@ -142,7 +142,7 @@ Test that locked accounts can be unlocked by the user.
     *   The account is unlocked once the user has confirmed a new password. In the "User Management" area, the "Failed Logins" value should be reset to 0.
     *   An Admin manually resetting a password or the user following a password reset email sent by the Admin will achieve the same effect.
 
-7 - Editing Users
+8 - Editing Users
 ---------------------
 
 Ensures admins and user managers can edit users
@@ -160,7 +160,7 @@ Ensures admins and user managers can edit users
    *  Admin users cannot edit or delete their current account in User management.
    
 
-8 - Filter Users
+9 - Filter Users
 ---------------------
 
 Test that user can search for specific user accounts.
@@ -186,7 +186,7 @@ Requires 3 users that have different roles and, if possible, are in different te
   * Multiple tenants can be selected.
 * Enabling the Role toggles will only show the user's types that match the enabled toggles.
    
-9 - Delete user - Orphaned courses - Transfer ownership to me
+10 - Delete user - Orphaned courses - Transfer ownership to me
 ---------------------
 
 Test that ownership of courses can be transferred.
@@ -216,7 +216,7 @@ Test that ownership of courses can be transferred.
   * Do not share with other users: Course not deleted; Course appears in "My courses" of deleter.
   * Partially share a course with the deleter: Course not deleted; Ownership is transferred; Admin should not be on the share wtih specific users list. Note: if the admin was the only person on the list to begin with this is now a private course.
  
- 10 - Delete user - Orphaned courses - Delete all unshared courses
+ 11 - Delete user - Orphaned courses - Delete all unshared courses
 ---------------------
 
 Test that Admins and User Managers can delete users.
@@ -248,7 +248,7 @@ Test that a deleted user's unshared courses are deleted.
   * Do not share with other users: Course deleted.
   * Partially share a course with the deleter: Code executes in following order: transfers ownership to me, deletes courses which are not shared with everyone or partially shared, removes me from the partially shared list. Note: If I was the only person on the partially shared list this will mean that the course will be private to me at the end.
 
- 11 - Delete user - Orphaned courses - Share all courses
+ 12 - Delete user - Orphaned courses - Share all courses
 ---------------------
 
 Test that Admins or User Managers can delete users.
