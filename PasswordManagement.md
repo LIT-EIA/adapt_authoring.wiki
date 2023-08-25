@@ -113,7 +113,7 @@ Test that the user cannot set a password that is part of the blocklist (e.g. Pas
 
 ### Expected result
 
-*   An error message will be shown next to the password field telling the user that the password ***REMOVED*** is too common and the password will not be saved
+*   An error message will be shown next to the password field telling the user that the password Password is too common and the password will not be saved
 *   ***REMOVED*** is successfully saved because it is not part of the blocklist (for now)
 
 --------------------------------
