@@ -53,7 +53,7 @@ Test that Admins can invite users.
 ### Expected result
 
 * Admins can send out invitation emails to enabled account users.
-* Email should contain urls to correct server instance's login page and the forgotten password page. It also includes the inviter's 
+* Email should contain urls to correct server instance's login page and the forgotten password page. It also includes the inviter's info
 
 4 - Reset password by admin email
 -----------------------------
