@@ -104,17 +104,17 @@ Test that the eye icon is shown when a user enters a password or a "confirm pass
 5 - Test that the blocklist works
 -----------------------------
 
-Test that the user cannot set a password that is part of the blocklist (e.g. Password) 
+Test that the user cannot set a password that is part of the blocklist (e.g. P@ssw0rd) 
 
 ### Test steps
 
-1.  Enter Password as a new password
-2.  Enter Password as a new password
+1.  Enter P@ssw0rd as a new password
+2.  Enter Y-fa/4f_ as a new password
 
 ### Expected result
 
 *   An error message will be shown next to the password field telling the user that the password Password is too common and the password will not be saved
-*   ***REMOVED*** is successfully saved because it is not part of the blocklist (for now)
+*   Y-fa/4f_ is successfully saved because it is not part of the blocklist (for now)
 
 --------------------------------
 
