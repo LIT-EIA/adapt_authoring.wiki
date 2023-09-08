@@ -252,3 +252,143 @@ Tests that it is possible to update an article.
 * The user is redirected to the page structure screen after save
 * The changes made to the article settings form remain intact and are still visible on the page structure screen or when the user revisits the article settings form
 -----------------------
+16 - Deleting an article
+-------------------------------------------------
+
+Tests that it is possible to delete an article.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Click on the delete icon of an article
+4.  Cick on the "Yes" button in the confirmation modal that appears after clicking on the delete icon from the previous step
+5.  Perform a hard refresh on the current web page
+
+### Expected result
+* The deleted article is no longer present in the page structure form
+-----------------------
+17 - Creating a block
+-------------------------------------------------
+
+Tests that it is possible to create a block.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Click on the "Add block" button that's inside an article card (Assuming that you have an article created, if not, create an article and then proceed with this step)
+
+### Expected result
+* A new block card appears within its associated article card
+
+-----------------------
+18 - Reading a block
+-------------------------------------------------
+
+Tests that it is possible to read a block.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Double click on a block
+
+### Expected result
+* The block settings screen is loaded with its proper contents without any error message
+-----------------------
+19 - Updating a block
+-------------------------------------------------
+
+Tests that it is possible to update a block.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Double click on a block
+4.  Update all the fields on the block settings form
+5.  Click save.
+
+### Expected result
+* The user is redirected to the page structure screen after save
+* The changes made to the block settings form remain intact and are still visible on the page structure screen or when the user revisits the block settings form
+-----------------------
+20 - Deleting a block
+-------------------------------------------------
+
+Tests that it is possible to delete a block.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Click on the delete icon of a block
+4.  Cick on the "Yes" button in the confirmation modal that appears after clicking on the delete icon from the previous step
+5.  Perform a hard refresh on the current web page
+
+### Expected result
+* The deleted block is no longer present in the page structure form
+-----------------------
+21 - Creating a component
+-------------------------------------------------
+
+Tests that it is possible to create a component.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Click on the "Add component" button that's inside a block card (Assuming that you have a block created, if not, create a block and then proceed with this step)
+
+### Expected result
+* A new component card appears within its associated block card
+
+-----------------------
+22 - Reading a component
+-------------------------------------------------
+
+Tests that it is possible to read a component.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Double click on a component
+
+### Expected result
+* The component settings screen is loaded with its proper contents without any error message
+-----------------------
+23 - Updating a component
+-------------------------------------------------
+
+Tests that it is possible to update a component.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Double click on a component
+4.  Update all the fields on the component settings form
+5.  Click save.
+
+### Expected result
+* The user is redirected to the page structure screen after save
+* The changes made to the component settings form remain intact and are still visible on the page structure screen or when the user revisits the copmonent settings form
+-----------------------
+20 - Deleting a component
+-------------------------------------------------
+
+Tests that it is possible to delete a component.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click on a page
+3.  Click on the delete icon of a component
+4.  Cick on the "Yes" button in the confirmation modal that appears after clicking on the delete icon from the previous step
+5.  Perform a hard refresh on the current web page
+
+### Expected result
+* The deleted component is no longer present in the page structure form
+-----------------------
