@@ -78,3 +78,72 @@ Tests that it is possible to delete a valid course.
 * The deleted course no longer appears on "My courses" page and on "Shared courses" page (if the course was shared)
 
 -----------------------
+5 - Updating project settings of a course
+-------------------------------------------------
+
+Tests that it is possible to update all the project settings of a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Project settings" menu.
+3.  Change all the fields in the "Project settings" form.
+4.  Click save.
+
+### Expected result
+* The user is redirected to the course's edit page after save
+* The changes made to the project settings' form remain intact and are still visible when the user revisits the form
+
+-----------------------
+6 - Updating configuration settings of a course
+-------------------------------------------------
+
+Tests that it is possible to update all the configuration settings of a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Configuration settings" menu.
+3.  Change all the fields in the "Configuration settings" form.
+4.  Click save.
+
+### Expected result
+* The user is redirected to the course's edit page after save
+* The changes made to the configuration settings' form remain intact and are still visible when the user revisits the form
+
+-----------------------
+7 - Picking a theme for a course
+-------------------------------------------------
+
+Tests that it is possible to pick a theme a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Theme picker" menu.
+3.  Change all the fields in the form.
+4.  Click save.
+
+### Expected result
+* The user is redirected to the course's edit page after save
+* The changes made to the theme picker's form remain intact and are still visible when the user revisits the form
+
+-----------------------
+8 - Saving a theme preset for a course
+-------------------------------------------------
+
+Tests that it is possible to pick a theme a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Theme picker" menu.
+3.  Click on "Save as preset".
+4.  Enter a name in the popup modal that appears after clicking on "Save as preset".
+5.  Click "Ok" after entering the name.
+
+
+### Expected result
+* A new preset appears in the "Preset" dropdown field in the theme picker form
+
+-----------------------
