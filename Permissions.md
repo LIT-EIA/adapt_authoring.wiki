@@ -115,7 +115,7 @@ Tests that it is possible to update all the configuration settings of a valid co
 7 - Picking a theme for a course
 -------------------------------------------------
 
-Tests that it is possible to pick a theme a valid course.
+Tests that it is possible to pick a theme for a valid course.
 
 ### Test steps
 
@@ -132,7 +132,7 @@ Tests that it is possible to pick a theme a valid course.
 8 - Saving a theme preset for a course
 -------------------------------------------------
 
-Tests that it is possible to pick a theme a valid course.
+Tests that it is possible to save a theme preset for a valid course.
 
 ### Test steps
 
@@ -146,4 +146,35 @@ Tests that it is possible to pick a theme a valid course.
 ### Expected result
 * A new preset appears in the "Preset" dropdown field in the theme picker form
 
+-----------------------
+9 - Creating a page for a course
+-------------------------------------------------
+
+Tests that it is possible to create a page for a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Add page" button.
+
+### Expected result
+* A new course card appears on the course form 
+
+-----------------------
+10 - Updating a page for a course
+-------------------------------------------------
+
+Tests that it is possible to update a page for a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Double click a page in the course form
+3.  Double click on the first card that contains the page title in the form
+4.  Update all the fields in the page settings form
+5.  Click save.
+
+### Expected result
+* The user is redirected to the page structure screen after save
+* The changes made to the page settings form remain intact and are still visible when the user revisits the form
 -----------------------
