@@ -48,3 +48,33 @@ Tests that it is possible to read a valid course.
 ### Expected result
 * The course page is loaded with its proper contents (i.e. asset, title, body text, etc.) without any error message
 -----------------------
+
+3 - Updating a course
+-------------------------------------------------
+
+Tests that it is possible to update a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Change one or many fields of the course (e.g. title, description, asset, etc.)
+3.  Click save.
+
+### Expected result
+* The changes made to the course are reflected on the course preview and the course's published version
+
+-----------------------
+4 - Deleting a course
+-------------------------------------------------
+
+Tests that it is possible to delete a valid course.
+
+### Test steps
+
+1.  From the dashboard, click on the delete icon of course.
+2.  Click on "Yes" in the confirmation modal that appears after clicking on the delete icon
+
+### Expected result
+* The deleted course no longer appears on "My courses" page and on "Shared courses" page (if the course was shared)
+
+-----------------------
