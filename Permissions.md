@@ -2,11 +2,18 @@ Permissions Checklist
 =========================================
 
 This checklist serves as a guide to ensure the permissions feature functions correctly for users with the role of a course creator on Adapt. Please ensure the following criteria are met: 
-1)	A course creator should be able to create, read, update, and delete their own courses. 
-2)	A course creator should be able to update all the project settings of their own courses.
-3)	A course creator should be able to update all the configuration settings of their own courses.
-4)	A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their own courses.
-5)	A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone.
+- A course creator should be able to create, read, update, and delete their own courses. 
+- A course creator should be able to update all the project settings of their own courses.
+- A course creator should be able to update all the configuration settings of their own courses.
+- A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their own courses.
+- A course creator should be able to create, read, update, and delete their own pages, articles, blocks and components.
+- A course creator's courses should function correctly 
+- A course creator should be able to read, update, and delete their shared courses. 
+- A course creator should be able to update all the project settings of their shared courses.
+- A course creator should be able to update all the configuration settings of their shared courses.
+- A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
+- A course creator's shared courses should function correctly 
+- A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone.
 
 **Number of test cases:**   
 -------------------------------------------------
@@ -27,4 +34,17 @@ Tests that it is possible to create a valid course.
 ### Expected result
 * New courses can be created.
 * If a course does not have a "Preview Image" set, then they are given the system's default image.
+-----------------------
+
+2 - Reading a course
+-------------------------------------------------
+
+Tests that it is possible to read a valid course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+
+### Expected result
+* The course page is loaded with its proper contents (i.e. asset, title, body text, etc.) without any error message
 -----------------------
