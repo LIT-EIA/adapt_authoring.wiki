@@ -376,7 +376,7 @@ Tests that it is possible to update a component.
 * The user is redirected to the page structure screen after save
 * The changes made to the component settings form remain intact and are still visible on the page structure screen or when the user revisits the copmonent settings form
 -----------------------
-20 - Deleting a component
+24 - Deleting a component
 -------------------------------------------------
 
 Tests that it is possible to delete a component.
@@ -391,4 +391,28 @@ Tests that it is possible to delete a component.
 
 ### Expected result
 * The deleted component is no longer present in the page structure form
+-----------------------
+25 - Course creator has access to the create (except for courses), read, update and delete functions for shared courses
+-------------------------------------------------
+
+Tests that it is possible to delete a component.
+
+### Test steps
+
+1.  Rerun all the test cases, but this time, use a shared course instead of one that you personally created for testing
+
+### Expected result
+* All of the cases should pass for a shared course
+-----------------------
+26 - Course creator has no access to the create (except for courses), read, update and delete functions for courses that are not shared and courses that they did not create
+-------------------------------------------------
+
+Tests that it is possible to delete a component.
+
+### Test steps
+
+1.  Rerun all the test cases, but this time, use a course that you did not personally create or shared for testing
+
+### Expected result
+* All of the cases should fail
 -----------------------
