@@ -14,6 +14,7 @@ This checklist serves as a guide to ensure the permissions feature functions cor
 - A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
 - A course creator's shared courses should function correctly (i.e. preview, import, export function properly)
 - A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
+- A course creator has access to the copy-paste feature
 
 **Number of test cases:**   
 -------------------------------------------------
@@ -436,3 +437,9 @@ Tests that it is possible to delete a component.
 ### Expected result
 * All of the cases should pass for a shared course
 -----------------------
+28 - Course creator has access to the copy-paste feature
+-----------------------------------------------
+
+Tests that it is possible to use the copy-paste feature
+
+Follow the test cases written here https://github.com/LIT-EIA/adapt_authoring/wiki/Copy%E2%80%90Paste
