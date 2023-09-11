@@ -13,7 +13,7 @@ This checklist serves as a guide to ensure the permissions feature functions cor
 - A course creator should be able to update all the configuration settings of their shared courses.
 - A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
 - A course creator's shared courses should function correctly 
-- A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone.
+- A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
 
 **Number of test cases:**   
 -------------------------------------------------
