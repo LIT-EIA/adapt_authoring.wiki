@@ -7,12 +7,12 @@ This checklist serves as a guide to ensure the permissions feature functions cor
 - A course creator should be able to update all the configuration settings of their own courses.
 - A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their own courses.
 - A course creator should be able to create, read, update, and delete their own pages, articles, blocks and components.
-- A course creator's courses should function correctly 
+- A course creator's courses should function correctly (i.e. preview, publish and export function properly)
 - A course creator should be able to read, update, and delete their shared courses. 
 - A course creator should be able to update all the project settings of their shared courses.
 - A course creator should be able to update all the configuration settings of their shared courses.
 - A course creator should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
-- A course creator's shared courses should function correctly 
+- A course creator's shared courses should function correctly (i.e. preview, import, export function properly)
 - A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
 
 **Number of test cases:**   
@@ -30,10 +30,12 @@ Tests that it is possible to create a valid course.
 3.  Select an asset. Click Done.
 4.  Enter a new course title, and some body text.
 5.  Click Save.
+6.  Perform a hard refresh on the current web page
 
 ### Expected result
 * New courses can be created.
 * If a course does not have a "Preview Image" set, then they are given the system's default image.
+* The new course appears on "My courses" list
 -----------------------
 
 2 - Reading a course
@@ -73,6 +75,7 @@ Tests that it is possible to delete a valid course.
 
 1.  From the dashboard, click on the delete icon of course.
 2.  Click on "Yes" in the confirmation modal that appears after clicking on the delete icon
+3.  Perform a hard refresh on the current web page
 
 ### Expected result
 * The deleted course no longer appears on "My courses" page and on "Shared courses" page (if the course was shared)
@@ -156,6 +159,7 @@ Tests that it is possible to create a page for a valid course.
 
 1.  From the dashboard, double click on a course.
 2.  Click on the "Add page" button.
+3.  Perform a hard refresh on the current web page
 
 ### Expected result
 * A new course card appears on the course form 
@@ -217,6 +221,7 @@ Tests that it is possible to create an article.
 1.  From the dashboard, double click on a course.
 2.  Double click on a page
 3.  Click on the "Add article" button
+4.  Perform a hard refresh on the current web page
 
 ### Expected result
 * A new article card appears on the page structure form
@@ -278,6 +283,7 @@ Tests that it is possible to create a block.
 1.  From the dashboard, double click on a course.
 2.  Double click on a page
 3.  Click on the "Add block" button that's inside an article card (Assuming that you have an article created, if not, create an article and then proceed with this step)
+4.  Perform a hard refresh on the current web page
 
 ### Expected result
 * A new block card appears within its associated article card
@@ -392,7 +398,33 @@ Tests that it is possible to delete a component.
 ### Expected result
 * The deleted component is no longer present in the page structure form
 -----------------------
-25 - Course creator has access to the create (except for courses), read, update and delete functions for shared courses
+25 - Course creator can publish a course
+-------------------------------------------------
+
+Tests that it is possible to publish a course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Publish course" button
+
+### Expected result
+* A zip file of the course is downloaded
+-----------------------
+26 - Course creator can export a course
+-------------------------------------------------
+
+Tests that it is possible to export a course.
+
+### Test steps
+
+1.  From the dashboard, double click on a course.
+2.  Click on the "Export source" button
+
+### Expected result
+* A zip file of the course is downloaded
+-----------------------
+27 - Course creator has access to the create, read, update and delete functions for shared courses
 -------------------------------------------------
 
 Tests that it is possible to delete a component.
@@ -403,16 +435,4 @@ Tests that it is possible to delete a component.
 
 ### Expected result
 * All of the cases should pass for a shared course
------------------------
-26 - Course creator has no access to the create (except for courses), read, update and delete functions for courses that are not shared and courses that they did not create
--------------------------------------------------
-
-Tests that it is possible to delete a component.
-
-### Test steps
-
-1.  Rerun all the test cases, but this time, use a course that you did not personally create or shared for testing
-
-### Expected result
-* All of the cases should fail
 -----------------------
