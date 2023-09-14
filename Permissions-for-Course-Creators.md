@@ -17,25 +17,6 @@ This checklist serves as a guide to ensure the permissions feature functions cor
 - A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
 - A course creator has access to the copy-paste feature
 
-**Accessibility Tester Permissions**
-
-This checklist serves as a guide to ensure the permissions feature functions correctly for users with the role of an accessibility tester on Adapt. Please ensure the following criteria are met:
-
-- An accessibility tester should be able to create, read, update, and delete their own courses. 
-- An accessibility tester should be able to update all the project settings of their own courses.
-- An accessibility tester should be able to update all the configuration settings of their own courses.
-- An accessibility tester should be able to pick a theme, save the theme as preset, and update the theme settings for their own courses.
-- An accessibility tester should be able to create, read, update, and delete their own pages, articles, blocks and components.
-- An accessibility tester's courses should function correctly (i.e. preview, publish and export function properly)
-- An accessibility tester should be able to read, update, and delete their shared courses. 
-- An accessibility tester should be able to update all the project settings of their shared courses.
-- An accessibility tester should be able to update all the configuration settings of their shared courses.
-- An accessibility tester should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
-- An accessibility tester's shared courses should function correctly (i.e. preview, import, export function properly)
-- An accessibility tester has access to the copy-paste feature
-- An accessibility tester has access to the courses that are created by another user and that are not shared 
-- An accessibility tester should not have access to update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
-
 **Number of test cases:**   
 -------------------------------------------------
 
