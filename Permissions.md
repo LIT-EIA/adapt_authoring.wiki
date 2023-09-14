@@ -1,6 +1,7 @@
 Permissions Checklist
 =========================================
 
+**Course Creator Permissions**
 This checklist serves as a guide to ensure the permissions feature functions correctly for users with the role of a course creator on Adapt. Please ensure the following criteria are met: 
 - A course creator should be able to create, read, update, and delete their own courses. 
 - A course creator should be able to update all the project settings of their own courses.
@@ -15,6 +16,25 @@ This checklist serves as a guide to ensure the permissions feature functions cor
 - A course creator's shared courses should function correctly (i.e. preview, import, export function properly)
 - A course creator should not have access to read, update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
 - A course creator has access to the copy-paste feature
+
+**Accessibility Tester Permissions**
+
+This checklist serves as a guide to ensure the permissions feature functions correctly for users with the role of an accessibility tester on Adapt. Please ensure the following criteria are met:
+
+- An accessibility tester should be able to create, read, update, and delete their own courses. 
+- An accessibility tester should be able to update all the project settings of their own courses.
+- An accessibility tester should be able to update all the configuration settings of their own courses.
+- An accessibility tester should be able to pick a theme, save the theme as preset, and update the theme settings for their own courses.
+- An accessibility tester should be able to create, read, update, and delete their own pages, articles, blocks and components.
+- An accessibility tester's courses should function correctly (i.e. preview, publish and export function properly)
+- An accessibility tester should be able to read, update, and delete their shared courses. 
+- An accessibility tester should be able to update all the project settings of their shared courses.
+- An accessibility tester should be able to update all the configuration settings of their shared courses.
+- An accessibility tester should be able to pick a theme, save the theme as preset, and update the theme settings for their shared courses.
+- An accessibility tester's shared courses should function correctly (i.e. preview, import, export function properly)
+- An accessibility tester has access to the copy-paste feature
+- An accessibility tester has access to the courses that are created by another user and that are not shared 
+- An accessibility tester should not have access to update, delete, or preview a course or page created by another user unless that user has explicitly shared the course with them or shared with everyone. Exception: All courses can be previewed without special permissions or login on the internal network.
 
 **Number of test cases:**   
 -------------------------------------------------
@@ -399,7 +419,7 @@ Tests that it is possible to delete a component.
 ### Expected result
 * The deleted component is no longer present in the page structure form
 -----------------------
-25 - Course creator can publish a course
+25 - Can publish a course
 -------------------------------------------------
 
 Tests that it is possible to publish a course.
@@ -425,7 +445,7 @@ Tests that it is possible to export a course.
 ### Expected result
 * A zip file of the course is downloaded
 -----------------------
-27 - Course creator has access to the create, read, update and delete functions for shared courses
+27 - Has access to the create, read, update and delete functions for shared courses
 -------------------------------------------------
 
 Tests that it is possible to delete a component.
@@ -437,9 +457,11 @@ Tests that it is possible to delete a component.
 ### Expected result
 * All of the cases should pass for a shared course
 -----------------------
-28 - Course creator has access to the copy-paste feature
+28 - Has access to the copy-paste feature
 -----------------------------------------------
 
 Tests that it is possible to use the copy-paste feature
 
 Follow the test cases written here https://github.com/LIT-EIA/adapt_authoring/wiki/Copy%E2%80%90Paste
+
+
