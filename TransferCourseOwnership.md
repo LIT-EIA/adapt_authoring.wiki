@@ -6,7 +6,7 @@ Transfer course ownership
 1 - Transfer all courses from a source user to a destination user
 -----------------------------
 
-Test that a super admin can transfer all courses from a user to another user
+Test that a super admin/content manager/user manager can transfer all courses from a user to another user
 
 ### Test steps
 
@@ -26,19 +26,21 @@ Test that a super admin can transfer all courses from a user to another user
 2 - Transfer a single course from a source user to a destination user
 -----------------------------
 
-Test that a super admin can transfer all courses from a user to another user
+Test that a super admin/content manager/user manager/course creator can transfer a single course they created to another user
 
 ### Test steps
 
-1.  From the dashboard, click on the 'gear' icon of a course.
+1.  From the dashboard, click on the 'gear' icon of a course from "My courses" collection.
 2.  Click on the "Transfer course ownership to" button.
 3.  Select a user in the modal dropdown field.
 4.  Click on the "Yes, I'm sure" button.
+5.  Repeat the above steps but in the "Shared courses" collection
 
 ### Expected result
 * A modal appears after the user clicks on the "Transfer course ownership to" button.
 * The course is successfully transferred from the source user to the destination user.
 * The source user no longer has the transferred course in their own courses collection.
 * The destination user has the source user's previous course in their own courses collection.
+* The user will get an error message when they try to transfer a course created by another user from the shared list 
 
 -----------------------------
