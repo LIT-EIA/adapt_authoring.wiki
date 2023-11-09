@@ -19,6 +19,19 @@ Tests that you can upload a new asset
 
 *   Taken back to asset management page, asset is visible.
 
+2 - Uploading a hidden (private) asset
+------------------------
+
+Tests that it is possible to upload an asset that is hidden from the library.
+
+### Test steps
+
+1.  
+
+### Expected result
+
+*   
+
 2 - Editing an asset
 ------------------------
 
