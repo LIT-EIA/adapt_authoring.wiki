@@ -43,10 +43,12 @@ Ensures its possible to search for an asset by name.
 ### Test steps
 
 1.  On the asset page, enter the name of an asset
+2.  Add a combination of other filters
 
 ### Expected result
 
-Assets can be filtered by name.
+*   Assets can be filtered by name.
+*   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test"
 
 4 - Searching by file type
 ------------------------------
@@ -59,17 +61,18 @@ Requires an asset of each available filter type to have been uploaded.
 1.  Click a file toggle. Check that only image type assets are shown.
 2.  Toggle off the filter.
 3.  Repeat for each toggle individually.
-4.  Select 2+ toggles at once.
+4.  Add a combination of other filters
 
 ### Expected result
 
 *   Enabling a toggle will show that asset type.
     *   When entering asset management, all asset type toggles will be off, and all assets (excluding deleted assets) will be shown.
+*   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test"
 
 5 - Searching by tags
 -------------------------
 
-Ensures that tags can be used to filter assets.
+Ensures that assets can be filtered by the current user's assets.
 
 ### Test steps
 
@@ -77,7 +80,76 @@ Ensures that tags can be used to filter assets.
 2.  Select a tag
 3.  After checking the results are as expected, select another tag
 4.  Check the results again, and remove the tags by clicking the 'X'
+5.  Add a combination of other filters
 
 ### Expected result
 
-Assets can be filtered by one or more tags.
+*   Assets can be filtered by one or more tags.
+*   The assets shown on the screen match the various filters applied. For example, if I filter by tag "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and associated with the tag "Test"
+
+6 - Searching by "My Assets"
+-------------------------
+
+Ensures that tags can be used to filter assets.
+
+### Test steps
+
+1.  Click on the "My Assets" toggle
+2.  Add a combination of other filters
+
+### Expected result
+
+*   The assets displayed on the screen all belong to the current user.
+*   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello" and by "My assets", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test" and the assets belong to the current user
+
+7 - Searching by "Hidden Assets"
+-------------------------
+
+Ensures that hidden assets can be filtered.
+
+### Test steps
+
+1.  Click on the "Hidden Assets" toggle
+2.  Add a combination of other filters
+
+### Expected result
+
+*   The assets displayed on the screen are all hidden assets.
+*   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello" and by "Hidden Assets", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test" and that are hidden.
+
+8 - Filters are persisted
+-------------------------
+
+Ensures that applied filters on the assets are persisted on page return.
+
+### Test steps
+
+1.  Apply a combination of filters on the Asset Management screen
+2.  Click on the global menu icon (top left corner of the screen) and go to the "Dashboard" page
+3.  Click on the global menu icon (top left corner of the screen) again and go back to the "Asset Management" page
+4.  Remove some filters, and then repeat step 2 and 3
+
+### Expected result
+
+*   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello" and by "Hidden Assets", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test" and that are hidden.
+*   When the user changes page and returns to the asset management page, the filters applied before are persisted (i.e. If I have applied the "My Assets" and "Hidden Assets" filters, when I go back to the "Asset Management" page, the toggles for those filters will still be shown as "on"/"selected")
+*   The current user can remove filters. On page return, the removed filters are no longer persisted
+
+9 - Super Admin and Content Manager can access all hidden assets
+-------------------------
+
+Ensures that a Super Admin and a Content Manager can view all the hidden assets
+
+### Test steps
+
+1.  Login as a user who is not a Super Admin nor a Content Manager
+2.  Upload assets to Adapt and set those assets as hidden/private
+3.  Go to another browser (or clear the session on the current browser) and login as a Super Admin
+4.  Go to the Asset Management page
+5.  Go to another browser (or clear the session on the current browser) and login as a Content Manager
+6.  Go to the Asset Management page
+
+### Expected result
+
+*   Super Admin can view the hidden assets on the Asset Management page
+*   Content Manager can view the hidden assets on the Asset Management page
