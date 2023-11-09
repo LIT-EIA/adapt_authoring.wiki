@@ -1,7 +1,7 @@
 Asset Management
 ==========================
 
-**Number of test cases:** 7  
+**Number of test cases:** 9  
 
 1 - Uploading a new asset
 -----------------------------
@@ -38,7 +38,7 @@ Tests that it is possible to upload an asset that is hidden from the library.
 *   Taken back to asset management page, asset is visible.
 *   On different accounts, asset is not visible
 
-2 - Editing an asset
+3 - Editing an asset
 ------------------------
 
 Tests that it is possible to edit an asset.
@@ -49,16 +49,16 @@ Tests that it is possible to edit an asset.
 2.  Click edit
 3.  Rename the file and click save
 4.  Ensure the renamed asset is visible in the asset list
-5   Click on the asset again
-6.  Click edit
-7.  Add the "Hide from asset library" checkbox
-8.  Ensure the asset is now hidden
+5.   Click on the asset again
+6.   Click edit
+7.   Add the "Hide from asset library" checkbox
+8.   Ensure the asset is now hidden
 
 ### Expected result
 
 Assets can be renamed. Assets can be toggled between hidden and not hidden
 
-3 - Searching by name
+4 - Searching by name
 -------------------------
 
 Ensures its possible to search for an asset by name.
@@ -73,7 +73,7 @@ Ensures its possible to search for an asset by name.
 *   Assets can be filtered by name.
 *   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test"
 
-4 - Searching by file type
+5 - Searching by file type
 ------------------------------
 
 Test that user can filter assets by file type.  
@@ -92,7 +92,7 @@ Requires an asset of each available filter type to have been uploaded.
     *   When entering asset management, all asset type toggles will be off, and all assets (excluding deleted assets) will be shown.
 *   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test"
 
-5 - Searching by tags
+6 - Searching by tags
 -------------------------
 
 Ensures that assets can be filtered by the current user's assets.
@@ -110,7 +110,7 @@ Ensures that assets can be filtered by the current user's assets.
 *   Assets can be filtered by one or more tags.
 *   The assets shown on the screen match the various filters applied. For example, if I filter by tag "Test" and by name "Hello", then all the assets shown on the screen must have a name that contains the keyword "Hello" and associated with the tag "Test"
 
-6 - Searching by "My Assets"
+7 - Searching by "My Assets"
 -------------------------
 
 Ensures that tags can be used to filter assets.
@@ -125,7 +125,7 @@ Ensures that tags can be used to filter assets.
 *   The assets displayed on the screen all belong to the current user.
 *   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello" and by "My assets", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test" and the assets belong to the current user
 
-7 - Searching by "Hidden Assets"
+8 - Searching by "Hidden Assets"
 -------------------------
 
 Ensures that hidden assets can be filtered.
@@ -140,7 +140,7 @@ Ensures that hidden assets can be filtered.
 *   The assets displayed on the screen are all hidden assets.
 *   The assets shown on the screen match the various filters applied. For example, if I filter by type "Test" and by name "Hello" and by "Hidden Assets", then all the assets shown on the screen must have a name that contains the keyword "Hello" and of type "Test" and that are hidden.
 
-8 - Filters are persisted
+9 - Filters are persisted
 -------------------------
 
 Ensures that applied filters on the assets are persisted on page return.
@@ -158,7 +158,7 @@ Ensures that applied filters on the assets are persisted on page return.
 *   When the user changes page and returns to the asset management page, the filters applied before are persisted (i.e. If I have applied the "My Assets" and "Hidden Assets" filters, when I go back to the "Asset Management" page, the toggles for those filters will still be shown as "on"/"selected")
 *   The current user can remove filters. On page return, the removed filters are no longer persisted
 
-9 - Super Admin and Content Manager can access all hidden assets
+10 - Super Admin and Content Manager can access all hidden assets
 -------------------------
 
 Ensures that a Super Admin and a Content Manager can view all the hidden assets
