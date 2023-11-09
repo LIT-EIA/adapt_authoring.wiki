@@ -26,11 +26,17 @@ Tests that it is possible to upload an asset that is hidden from the library.
 
 ### Test steps
 
-1.  
+1.  Navigate to asset management
+2.  Click Upload new asset
+3.  Enter a title, description, tag and select a file
+4.  Select the "Hide from asset library" checkbox
+5.  Click save
+6.  Repeat step 2 to 5 but directly from a course
 
 ### Expected result
 
-*   
+*   Taken back to asset management page, asset is visible.
+*   On different accounts, asset is not visible
 
 2 - Editing an asset
 ------------------------
@@ -43,10 +49,14 @@ Tests that it is possible to edit an asset.
 2.  Click edit
 3.  Rename the file and click save
 4.  Ensure the renamed asset is visible in the asset list
+5   Click on the asset again
+6.  Click edit
+7.  Add the "Hide from asset library" checkbox
+8.  Ensure the asset is now hidden
 
 ### Expected result
 
-Assets can be renamed.
+Assets can be renamed. Assets can be toggled between hidden and not hidden
 
 3 - Searching by name
 -------------------------
